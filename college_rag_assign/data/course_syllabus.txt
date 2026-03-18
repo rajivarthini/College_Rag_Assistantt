@@ -1,0 +1,36 @@
+Course Syllabus: Data Structures
+
+Prerequisites:
+- Basic Programming (C/C++/Python)
+- Discrete Mathematics
+
+Topics:
+Unit 1: Arrays and Linked Lists
+Unit 2: Stacks and Queues
+Unit 3: Trees and Graphs
+Unit 4: Sorting and Searching Algorithms
+
+Course Syllabus: Operating Systems
+
+Prerequisites:
+- Computer Organization
+- Data Structures
+
+Topics:
+Unit 1: Introduction to OS
+Unit 2: Process Management
+Unit 3: Memory Management
+Unit 4: File Systems
+
+Unit 1 Details: Types of operating systems (batch, time-sharing, distributed), system calls, OS services
+Unit 2 Details: Process scheduling algorithms (FCFS, SJF, Round Robin), threads, inter-process communication, deadlocks (prevention & avoidance)
+Unit 3 Details: Memory allocation techniques (paging, segmentation), virtual memory, page replacement algorithms (FIFO, LRU)
+Unit 4 Details: File organization, directory structures, file allocation methods, disk scheduling algorithms
+Synchronization Techniques: Semaphores, mutex, critical section problem
+Case Studies: Linux and Windows OS architecture basics
+Lab Exercises: Simulation of scheduling algorithms and memory management
+Mini Project: Process scheduling simulator
+
+Recommended Books:
+“Operating System Concepts” by Silberschatz
+“Modern Operating Systems” by Andrew S. Tanenbaum
